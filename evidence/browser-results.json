@@ -1,0 +1,109 @@
+{
+  "baseUrl": "http://127.0.0.1:4173/",
+  "browser": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+  "results": [
+    {
+      "name": "boots live WebGL2 on the Intel HD 620 with 9 meshes and no page errors",
+      "ok": true,
+      "ms": 16
+    },
+    {
+      "name": "pointer listeners are root-scoped (document pointer does not move the mascot)",
+      "ok": true,
+      "ms": 550
+    },
+    {
+      "name": "pointer gaze tracks right/left, reverses smoothly, and returns to neutral",
+      "ok": true,
+      "ms": 3247
+    },
+    {
+      "name": "proximity curiosity triggers once on approach",
+      "ok": true,
+      "ms": 1701
+    },
+    {
+      "name": "click/tap reaction plays A05_EXPR_SURPRISE_1200",
+      "ok": true,
+      "ms": 490
+    },
+    {
+      "name": "keyboard equivalents: arrows look, Escape neutral, Enter reacts, H hops",
+      "ok": true,
+      "ms": 4483
+    },
+    {
+      "name": "touch tap reacts (touch + mouse + keyboard parity)",
+      "ok": true,
+      "ms": 701
+    },
+    {
+      "name": "hop: 780 ms arc with takeoff/apex/landing/settled and 0.299864 BU peak",
+      "ok": true,
+      "ms": 1292
+    },
+    {
+      "name": "facial reaction mid-air cannot cancel the hop arc; landing fires exactly once",
+      "ok": true,
+      "ms": 1458
+    },
+    {
+      "name": "expression changes interrupt clips smoothly (no pose snap)",
+      "ok": true,
+      "ms": 1446
+    },
+    {
+      "name": "pause freezes the clock and pose; resume continues",
+      "ok": true,
+      "ms": 1257
+    },
+    {
+      "name": "reduced motion defaults to the approved static image; demo fallback restores live",
+      "ok": true,
+      "ms": 788
+    },
+    {
+      "name": "no dark-mode recolour: canvas pixels are identical on light and dark backgrounds",
+      "ok": true,
+      "ms": 839
+    },
+    {
+      "name": "resize: visible-width sizing keeps a square, size-appropriate buffer",
+      "ok": true,
+      "ms": 880
+    },
+    {
+      "name": "hidden tab and offscreen suspension stop the animation loop",
+      "ok": true,
+      "ms": 1882
+    },
+    {
+      "name": "WebGL context loss shows the static fallback and restores the live runtime",
+      "ok": true,
+      "ms": 698
+    },
+    {
+      "name": "teardown and remount in the same container",
+      "ok": true,
+      "ms": 605
+    },
+    {
+      "name": "load failure falls back to the optimized static image",
+      "ok": true,
+      "ms": 363
+    },
+    {
+      "name": "WebGL2 unavailable falls back before creating a renderer",
+      "ok": true,
+      "ms": 102
+    },
+    {
+      "name": "prefers-reduced-motion at boot defaults to the static approved character",
+      "ok": true,
+      "ms": 111
+    }
+  ],
+  "failures": 0,
+  "consoleErrors": [],
+  "pageErrors": []
+}

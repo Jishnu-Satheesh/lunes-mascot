@@ -1,0 +1,184 @@
+{
+  "capturedAt": "2026-12-16T14:24:21.983Z",
+  "note": "Compressed sizes: gzip level 9, brotli quality 11. dist/ and public/assets are copied to dist/assets at build time; dist files are counted once.",
+  "dist": {
+    "files": [
+      {
+        "path": "dist/assets/compare-BrlRs0me.js",
+        "bytes": 1511,
+        "gzip": 762,
+        "brotli": 657
+      },
+      {
+        "path": "dist/assets/lunes-clips-v1.json",
+        "bytes": 629759,
+        "gzip": 98416,
+        "brotli": 61662
+      },
+      {
+        "path": "dist/assets/lunes-fallback-256.png",
+        "bytes": 34771,
+        "gzip": 34517,
+        "brotli": 34417
+      },
+      {
+        "path": "dist/assets/lunes-fallback-512.png",
+        "bytes": 124141,
+        "gzip": 122789,
+        "brotli": 122743
+      },
+      {
+        "path": "dist/assets/lunes-fallback-v1.json",
+        "bytes": 396,
+        "gzip": 269,
+        "brotli": 240
+      },
+      {
+        "path": "dist/assets/lunes-mascot-v1.glb",
+        "bytes": 1343720,
+        "gzip": 895274,
+        "brotli": 360407
+      },
+      {
+        "path": "dist/assets/lunes-rig-v1.json",
+        "bytes": 5838,
+        "gzip": 2054,
+        "brotli": 1770
+      },
+      {
+        "path": "dist/assets/main-BVC3PPmO.js",
+        "bytes": 5670,
+        "gzip": 2094,
+        "brotli": 1852
+      },
+      {
+        "path": "dist/assets/main-loEwsJl4.css",
+        "bytes": 9085,
+        "gzip": 2672,
+        "brotli": 2308
+      },
+      {
+        "path": "dist/assets/runtime-COx3dENC.js",
+        "bytes": 669084,
+        "gzip": 167842,
+        "brotli": 137862
+      },
+      {
+        "path": "dist/compare.html",
+        "bytes": 1750,
+        "gzip": 945,
+        "brotli": 699
+      },
+      {
+        "path": "dist/index.html",
+        "bytes": 6218,
+        "gzip": 1750,
+        "brotli": 1427
+      }
+    ],
+    "totals": {
+      "bytes": 2831943,
+      "gzip": 1329384,
+      "brotli": 726044
+    }
+  },
+  "assets": {
+    "files": [
+      {
+        "path": "public/assets/lunes-clips-v1.json",
+        "bytes": 629759,
+        "gzip": 98416,
+        "brotli": 61662
+      },
+      {
+        "path": "public/assets/lunes-fallback-256.png",
+        "bytes": 34771,
+        "gzip": 34517,
+        "brotli": 34417
+      },
+      {
+        "path": "public/assets/lunes-fallback-512.png",
+        "bytes": 124141,
+        "gzip": 122789,
+        "brotli": 122743
+      },
+      {
+        "path": "public/assets/lunes-fallback-v1.json",
+        "bytes": 396,
+        "gzip": 269,
+        "brotli": 240
+      },
+      {
+        "path": "public/assets/lunes-mascot-v1.glb",
+        "bytes": 1343720,
+        "gzip": 895274,
+        "brotli": 360407
+      },
+      {
+        "path": "public/assets/lunes-rig-v1.json",
+        "bytes": 5838,
+        "gzip": 2054,
+        "brotli": 1770
+      }
+    ],
+    "totals": {
+      "bytes": 2138625,
+      "gzip": 1153319,
+      "brotli": 581239
+    }
+  },
+  "entryJs": {
+    "files": [
+      {
+        "path": "dist/assets/main-BVC3PPmO.js",
+        "bytes": 5670,
+        "gzip": 2094,
+        "brotli": 1852
+      },
+      {
+        "path": "dist/assets/runtime-COx3dENC.js",
+        "bytes": 669084,
+        "gzip": 167842,
+        "brotli": 137862
+      }
+    ],
+    "totals": {
+      "bytes": 674754,
+      "gzip": 169936,
+      "brotli": 139714
+    }
+  },
+  "livePayload": {
+    "files": [
+      "dist/compare.html",
+      "dist/index.html",
+      "dist/assets/main-loEwsJl4.css",
+      "dist/assets/compare-BrlRs0me.js",
+      "dist/assets/main-BVC3PPmO.js",
+      "dist/assets/runtime-COx3dENC.js",
+      "public/assets/lunes-mascot-v1.glb",
+      "public/assets/lunes-rig-v1.json",
+      "public/assets/lunes-clips-v1.json"
+    ],
+    "bytes": 2672635,
+    "gzip": 1171809,
+    "brotli": 568644,
+    "gzipMB": 1.172,
+    "brotliMB": 0.569
+  },
+  "fallbackPayload": {
+    "r512": {
+      "bytes": 817855,
+      "gzip": 299123,
+      "brotli": 267788
+    },
+    "r256": {
+      "bytes": 728485,
+      "gzip": 210851,
+      "brotli": 179462
+    }
+  },
+  "budget": {
+    "targetCompressedMB": 1
+  }
+}

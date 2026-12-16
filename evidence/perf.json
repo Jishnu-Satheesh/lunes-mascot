@@ -1,0 +1,744 @@
+{
+  "capturedAt": "2026-12-16T14:25:33.761Z",
+  "environment": {
+    "browser": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+    "browserViewport": {
+      "width": 1280,
+      "height": 1000,
+      "dpr": 1
+    },
+    "gpuRenderer": "ANGLE (Intel, Mesa Intel(R) HD Graphics 620 (KBL GT2), OpenGL 4.6)",
+    "webgl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+    "rendering": "hardware (ANGLE OpenGL on Intel HD Graphics 620)",
+    "softwareRenderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "note": "Headless Chrome with --use-gl=angle --use-angle=gl --ignore-gpu-blocklist --enable-gpu uses the real Intel GPU via Mesa/ANGLE. Without those flags Chrome falls back to SwiftShader (software); those runs are reported separately under software."
+  },
+  "method": {
+    "sampleMs": 3000,
+    "warmupMs": 1400,
+    "baseline": "Fixed 1024x1024 WebGL buffer, DPR 1, 2048 shadow map, MSAA antialias.",
+    "optimized": "Buffer capped at 1024 longest side and matched to CSS size * min(DPR, 2); 1024 shadow map; no MSAA.",
+    "fps": "Counted requestAnimationFrame callbacks inside the page over the sample window.",
+    "trianglesNote": "drawCalls/triangles cover the main pass plus the shadow pass (9 meshes x 2). Scene content is 9 meshes / 65,392 triangles."
+  },
+  "hardwareRuns": [
+    {
+      "quality": "baseline",
+      "width": 80,
+      "url": "http://127.0.0.1:4173/?theme=light&quality=baseline&width=80",
+      "renderer": "ANGLE (Intel, Mesa Intel(R) HD Graphics 620 (KBL GT2), OpenGL 4.6)",
+      "webgl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+      "cssSize": {
+        "cssWidth": 114.22,
+        "cssHeight": 114.22
+      },
+      "canvasBuffer": "1024x1024",
+      "pixelRatio": 1,
+      "fps": 57.84,
+      "frameMsMean": 17.19,
+      "frameMsP50": 16.7,
+      "frameMsP95": 16.8,
+      "frameMsMax": 33.4,
+      "sampledFrames": 176,
+      "drawCalls": 18,
+      "triangles": 130784,
+      "sceneMeshes": 9,
+      "textures": 8,
+      "programs": 8,
+      "jsHeapMB": 12.90986442565918,
+      "stats": {
+        "mode": "live",
+        "ready": true,
+        "paused": false,
+        "reducedMotion": false,
+        "suspended": false,
+        "contextLost": false,
+        "fps": 57.60092161474583,
+        "frameMs": 17.360833333333336,
+        "frameMsP95": 16.800000000000182,
+        "frameCount": 249,
+        "drawCalls": 18,
+        "triangles": 130784,
+        "geometries": 9,
+        "textures": 8,
+        "programs": 8,
+        "canvasWidth": 1024,
+        "canvasHeight": 1024,
+        "pixelRatio": 1,
+        "jsHeapMB": 12.90986442565918,
+        "gpuRenderer": "ANGLE (Intel, Mesa Intel(R) HD Graphics 620 (KBL GT2), OpenGL 4.6)",
+        "webglVersion": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+        "activeLoops": 1,
+        "gl": {
+          "textures": 8,
+          "geometries": 9,
+          "programs": 8
+        }
+      }
+    },
+    {
+      "quality": "baseline",
+      "width": 110,
+      "url": "http://127.0.0.1:4173/?theme=light&quality=baseline&width=110",
+      "renderer": "ANGLE (Intel, Mesa Intel(R) HD Graphics 620 (KBL GT2), OpenGL 4.6)",
+      "webgl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+      "cssSize": {
+        "cssWidth": 157.05,
+        "cssHeight": 157.05
+      },
+      "canvasBuffer": "1024x1024",
+      "pixelRatio": 1,
+      "fps": 56.75,
+      "frameMsMean": 17.52,
+      "frameMsP50": 16.7,
+      "frameMsP95": 16.8,
+      "frameMsMax": 33.4,
+      "sampledFrames": 172,
+      "drawCalls": 18,
+      "triangles": 130784,
+      "sceneMeshes": 9,
+      "textures": 8,
+      "programs": 8,
+      "jsHeapMB": 15.892833709716797,
+      "stats": {
+        "mode": "live",
+        "ready": true,
+        "paused": false,
+        "reducedMotion": false,
+        "suspended": false,
+        "contextLost": false,
+        "fps": 58.539440948338935,
+        "frameMs": 17.082500000000003,
+        "frameMsP95": 16.800000000000182,
+        "frameCount": 251,
+        "drawCalls": 18,
+        "triangles": 130784,
+        "geometries": 9,
+        "textures": 8,
+        "programs": 8,
+        "canvasWidth": 1024,
+        "canvasHeight": 1024,
+        "pixelRatio": 1,
+        "jsHeapMB": 15.892833709716797,
+        "gpuRenderer": "ANGLE (Intel, Mesa Intel(R) HD Graphics 620 (KBL GT2), OpenGL 4.6)",
+        "webglVersion": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+        "activeLoops": 1,
+        "gl": {
+          "textures": 8,
+          "geometries": 9,
+          "programs": 8
+        }
+      }
+    },
+    {
+      "quality": "baseline",
+      "width": 160,
+      "url": "http://127.0.0.1:4173/?theme=light&quality=baseline&width=160",
+      "renderer": "ANGLE (Intel, Mesa Intel(R) HD Graphics 620 (KBL GT2), OpenGL 4.6)",
+      "webgl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+      "cssSize": {
+        "cssWidth": 228.44,
+        "cssHeight": 228.44
+      },
+      "canvasBuffer": "1024x1024",
+      "pixelRatio": 1,
+      "fps": 56.63,
+      "frameMsMean": 17.56,
+      "frameMsP50": 16.7,
+      "frameMsP95": 33.2,
+      "frameMsMax": 33.4,
+      "sampledFrames": 172,
+      "drawCalls": 18,
+      "triangles": 130784,
+      "sceneMeshes": 9,
+      "textures": 8,
+      "programs": 8,
+      "jsHeapMB": 27.98506259918213,
+      "stats": {
+        "mode": "live",
+        "ready": true,
+        "paused": false,
+        "reducedMotion": false,
+        "suspended": false,
+        "contextLost": false,
+        "fps": 58.53944094833894,
+        "frameMs": 17.0825,
+        "frameMsP95": 16.800000000000182,
+        "frameCount": 251,
+        "drawCalls": 18,
+        "triangles": 130784,
+        "geometries": 9,
+        "textures": 8,
+        "programs": 8,
+        "canvasWidth": 1024,
+        "canvasHeight": 1024,
+        "pixelRatio": 1,
+        "jsHeapMB": 27.98506259918213,
+        "gpuRenderer": "ANGLE (Intel, Mesa Intel(R) HD Graphics 620 (KBL GT2), OpenGL 4.6)",
+        "webglVersion": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+        "activeLoops": 1,
+        "gl": {
+          "textures": 8,
+          "geometries": 9,
+          "programs": 8
+        }
+      }
+    },
+    {
+      "quality": "baseline",
+      "width": 256,
+      "url": "http://127.0.0.1:4173/?theme=light&quality=baseline&width=256",
+      "renderer": "ANGLE (Intel, Mesa Intel(R) HD Graphics 620 (KBL GT2), OpenGL 4.6)",
+      "webgl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+      "cssSize": {
+        "cssWidth": 365.5,
+        "cssHeight": 365.5
+      },
+      "canvasBuffer": "1024x1024",
+      "pixelRatio": 1,
+      "fps": 57.17,
+      "frameMsMean": 17.39,
+      "frameMsP50": 16.7,
+      "frameMsP95": 33.3,
+      "frameMsMax": 33.4,
+      "sampledFrames": 173,
+      "drawCalls": 18,
+      "triangles": 130784,
+      "sceneMeshes": 9,
+      "textures": 8,
+      "programs": 8,
+      "jsHeapMB": 25.91505241394043,
+      "stats": {
+        "mode": "live",
+        "ready": true,
+        "paused": false,
+        "reducedMotion": false,
+        "suspended": false,
+        "contextLost": false,
+        "fps": 57.142857142857146,
+        "frameMs": 17.5,
+        "frameMsP95": 16.800000000000182,
+        "frameCount": 252,
+        "drawCalls": 18,
+        "triangles": 130784,
+        "geometries": 9,
+        "textures": 8,
+        "programs": 8,
+        "canvasWidth": 1024,
+        "canvasHeight": 1024,
+        "pixelRatio": 1,
+        "jsHeapMB": 25.91505241394043,
+        "gpuRenderer": "ANGLE (Intel, Mesa Intel(R) HD Graphics 620 (KBL GT2), OpenGL 4.6)",
+        "webglVersion": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+        "activeLoops": 1,
+        "gl": {
+          "textures": 8,
+          "geometries": 9,
+          "programs": 8
+        }
+      }
+    },
+    {
+      "quality": "optimized",
+      "width": 80,
+      "url": "http://127.0.0.1:4173/?theme=light&quality=optimized&width=80",
+      "renderer": "ANGLE (Intel, Mesa Intel(R) HD Graphics 620 (KBL GT2), OpenGL 4.6)",
+      "webgl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+      "cssSize": {
+        "cssWidth": 114.22,
+        "cssHeight": 114.22
+      },
+      "canvasBuffer": "114x114",
+      "pixelRatio": 1,
+      "fps": 59.55,
+      "frameMsMean": 16.7,
+      "frameMsP50": 16.7,
+      "frameMsP95": 16.7,
+      "frameMsMax": 16.8,
+      "sampledFrames": 181,
+      "drawCalls": 18,
+      "triangles": 130784,
+      "sceneMeshes": 9,
+      "textures": 8,
+      "programs": 8,
+      "jsHeapMB": 35.15151405334473,
+      "stats": {
+        "mode": "live",
+        "ready": true,
+        "paused": false,
+        "reducedMotion": false,
+        "suspended": false,
+        "contextLost": false,
+        "fps": 60.00300015000751,
+        "frameMs": 16.66583333333333,
+        "frameMsP95": 16.700000000000728,
+        "frameCount": 266,
+        "drawCalls": 18,
+        "triangles": 130784,
+        "geometries": 9,
+        "textures": 8,
+        "programs": 8,
+        "canvasWidth": 114,
+        "canvasHeight": 114,
+        "pixelRatio": 1,
+        "jsHeapMB": 35.15151405334473,
+        "gpuRenderer": "ANGLE (Intel, Mesa Intel(R) HD Graphics 620 (KBL GT2), OpenGL 4.6)",
+        "webglVersion": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+        "activeLoops": 1,
+        "gl": {
+          "textures": 8,
+          "geometries": 9,
+          "programs": 8
+        }
+      }
+    },
+    {
+      "quality": "optimized",
+      "width": 110,
+      "url": "http://127.0.0.1:4173/?theme=light&quality=optimized&width=110",
+      "renderer": "ANGLE (Intel, Mesa Intel(R) HD Graphics 620 (KBL GT2), OpenGL 4.6)",
+      "webgl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+      "cssSize": {
+        "cssWidth": 157.05,
+        "cssHeight": 157.05
+      },
+      "canvasBuffer": "157x157",
+      "pixelRatio": 1,
+      "fps": 58.41,
+      "frameMsMean": 17.02,
+      "frameMsP50": 16.7,
+      "frameMsP95": 16.8,
+      "frameMsMax": 50,
+      "sampledFrames": 177,
+      "drawCalls": 18,
+      "triangles": 130784,
+      "sceneMeshes": 9,
+      "textures": 8,
+      "programs": 8,
+      "jsHeapMB": 42.99560070037842,
+      "stats": {
+        "mode": "live",
+        "ready": true,
+        "paused": false,
+        "reducedMotion": false,
+        "suspended": false,
+        "contextLost": false,
+        "fps": 58.53944094833894,
+        "frameMs": 17.0825,
+        "frameMsP95": 16.799999999999272,
+        "frameCount": 263,
+        "drawCalls": 18,
+        "triangles": 130784,
+        "geometries": 9,
+        "textures": 8,
+        "programs": 8,
+        "canvasWidth": 157,
+        "canvasHeight": 157,
+        "pixelRatio": 1,
+        "jsHeapMB": 42.99560070037842,
+        "gpuRenderer": "ANGLE (Intel, Mesa Intel(R) HD Graphics 620 (KBL GT2), OpenGL 4.6)",
+        "webglVersion": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+        "activeLoops": 1,
+        "gl": {
+          "textures": 8,
+          "geometries": 9,
+          "programs": 8
+        }
+      }
+    },
+    {
+      "quality": "optimized",
+      "width": 160,
+      "url": "http://127.0.0.1:4173/?theme=light&quality=optimized&width=160",
+      "renderer": "ANGLE (Intel, Mesa Intel(R) HD Graphics 620 (KBL GT2), OpenGL 4.6)",
+      "webgl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+      "cssSize": {
+        "cssWidth": 228.44,
+        "cssHeight": 228.44
+      },
+      "canvasBuffer": "228x228",
+      "pixelRatio": 1,
+      "fps": 59.8,
+      "frameMsMean": 16.63,
+      "frameMsP50": 16.7,
+      "frameMsP95": 16.8,
+      "frameMsMax": 16.8,
+      "sampledFrames": 181,
+      "drawCalls": 18,
+      "triangles": 130784,
+      "sceneMeshes": 9,
+      "textures": 8,
+      "programs": 8,
+      "jsHeapMB": 50.89060306549072,
+      "stats": {
+        "mode": "live",
+        "ready": true,
+        "paused": false,
+        "reducedMotion": false,
+        "suspended": false,
+        "contextLost": false,
+        "fps": 60.00300015000751,
+        "frameMs": 16.66583333333333,
+        "frameMsP95": 16.799999999999727,
+        "frameCount": 266,
+        "drawCalls": 18,
+        "triangles": 130784,
+        "geometries": 9,
+        "textures": 8,
+        "programs": 8,
+        "canvasWidth": 228,
+        "canvasHeight": 228,
+        "pixelRatio": 1,
+        "jsHeapMB": 50.89060306549072,
+        "gpuRenderer": "ANGLE (Intel, Mesa Intel(R) HD Graphics 620 (KBL GT2), OpenGL 4.6)",
+        "webglVersion": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+        "activeLoops": 1,
+        "gl": {
+          "textures": 8,
+          "geometries": 9,
+          "programs": 8
+        }
+      }
+    },
+    {
+      "quality": "optimized",
+      "width": 256,
+      "url": "http://127.0.0.1:4173/?theme=light&quality=optimized&width=256",
+      "renderer": "ANGLE (Intel, Mesa Intel(R) HD Graphics 620 (KBL GT2), OpenGL 4.6)",
+      "webgl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+      "cssSize": {
+        "cssWidth": 365.5,
+        "cssHeight": 365.5
+      },
+      "canvasBuffer": "366x366",
+      "pixelRatio": 1,
+      "fps": 59.72,
+      "frameMsMean": 16.65,
+      "frameMsP50": 16.7,
+      "frameMsP95": 16.7,
+      "frameMsMax": 16.8,
+      "sampledFrames": 181,
+      "drawCalls": 18,
+      "triangles": 130784,
+      "sceneMeshes": 9,
+      "textures": 8,
+      "programs": 8,
+      "jsHeapMB": 48.24210834503174,
+      "stats": {
+        "mode": "live",
+        "ready": true,
+        "paused": false,
+        "reducedMotion": false,
+        "suspended": false,
+        "contextLost": false,
+        "fps": 59.999999999999986,
+        "frameMs": 16.66666666666667,
+        "frameMsP95": 16.700000000000728,
+        "frameCount": 265,
+        "drawCalls": 18,
+        "triangles": 130784,
+        "geometries": 9,
+        "textures": 8,
+        "programs": 8,
+        "canvasWidth": 366,
+        "canvasHeight": 366,
+        "pixelRatio": 1,
+        "jsHeapMB": 48.24210834503174,
+        "gpuRenderer": "ANGLE (Intel, Mesa Intel(R) HD Graphics 620 (KBL GT2), OpenGL 4.6)",
+        "webglVersion": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+        "activeLoops": 1,
+        "gl": {
+          "textures": 8,
+          "geometries": 9,
+          "programs": 8
+        }
+      }
+    }
+  ],
+  "softwareRuns": [
+    {
+      "quality": "baseline",
+      "width": 256,
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "canvasBuffer": "1024x1024",
+      "fps": 2.05,
+      "frameMsMean": 426,
+      "frameMsP95": 516.6,
+      "drawCalls": 18,
+      "triangles": 130784,
+      "jsHeapMB": 12.856976509094238
+    },
+    {
+      "quality": "optimized",
+      "width": 256,
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "canvasBuffer": "366x366",
+      "fps": 4.48,
+      "frameMsMean": 208.3,
+      "frameMsP95": 250,
+      "drawCalls": 18,
+      "triangles": 130784,
+      "jsHeapMB": 22.881712913513184
+    }
+  ],
+  "visual": {
+    "shots": [
+      {
+        "file": "evidence/screenshots/review-light-256.png",
+        "kind": "review",
+        "theme": "light",
+        "width": 256
+      },
+      {
+        "file": "evidence/screenshots/review-dark-256.png",
+        "kind": "review",
+        "theme": "dark",
+        "width": 256
+      },
+      {
+        "file": "evidence/screenshots/review-light-static-fallback.png",
+        "kind": "fallback",
+        "theme": "light",
+        "width": 256
+      },
+      {
+        "file": "evidence/screenshots/compare-light.png",
+        "kind": "compare",
+        "theme": "light",
+        "width": "80,110,160,256",
+        "page": {
+          "w": 1164,
+          "h": 475
+        }
+      },
+      {
+        "file": "evidence/screenshots/compare-dark.png",
+        "kind": "compare",
+        "theme": "dark",
+        "width": "80,110,160,256",
+        "page": {
+          "w": 1164,
+          "h": 475
+        }
+      },
+      {
+        "file": "evidence/screenshots/compare-light-dark.png",
+        "kind": "compare",
+        "theme": "light+dark",
+        "width": "80,110,160,256",
+        "page": {
+          "w": 1164,
+          "h": 932
+        }
+      }
+    ],
+    "sheets": [
+      {
+        "theme": "light",
+        "results": [
+          {
+            "theme": "light",
+            "width": 80,
+            "mode": "live",
+            "buffer": "114x114",
+            "fallbackReason": null
+          },
+          {
+            "theme": "light",
+            "width": 110,
+            "mode": "live",
+            "buffer": "157x157",
+            "fallbackReason": null
+          },
+          {
+            "theme": "light",
+            "width": 160,
+            "mode": "live",
+            "buffer": "228x228",
+            "fallbackReason": null
+          },
+          {
+            "theme": "light",
+            "width": 256,
+            "mode": "live",
+            "buffer": "366x366",
+            "fallbackReason": null
+          }
+        ],
+        "checks": [
+          {
+            "mode": "live",
+            "width": 80,
+            "buffer": "114x114",
+            "canvasWidth": 114,
+            "canvasHeight": 114,
+            "cssWidth": 114.22,
+            "cssHeight": 114.22,
+            "square": true,
+            "canvasFill": true,
+            "rootBackground": "rgba(0, 0, 0, 0)",
+            "stageBackground": "rgba(0, 0, 0, 0)",
+            "border": "0px",
+            "boxShadow": "none",
+            "canvasBackground": "rgba(0, 0, 0, 0)",
+            "visiblePx": 80
+          },
+          {
+            "mode": "live",
+            "width": 110,
+            "buffer": "157x157",
+            "canvasWidth": 157,
+            "canvasHeight": 157,
+            "cssWidth": 157.05,
+            "cssHeight": 157.05,
+            "square": true,
+            "canvasFill": true,
+            "rootBackground": "rgba(0, 0, 0, 0)",
+            "stageBackground": "rgba(0, 0, 0, 0)",
+            "border": "0px",
+            "boxShadow": "none",
+            "canvasBackground": "rgba(0, 0, 0, 0)",
+            "visiblePx": 109.99
+          },
+          {
+            "mode": "live",
+            "width": 160,
+            "buffer": "228x228",
+            "canvasWidth": 228,
+            "canvasHeight": 228,
+            "cssWidth": 228.44,
+            "cssHeight": 228.44,
+            "square": true,
+            "canvasFill": true,
+            "rootBackground": "rgba(0, 0, 0, 0)",
+            "stageBackground": "rgba(0, 0, 0, 0)",
+            "border": "0px",
+            "boxShadow": "none",
+            "canvasBackground": "rgba(0, 0, 0, 0)",
+            "visiblePx": 160
+          },
+          {
+            "mode": "live",
+            "width": 256,
+            "buffer": "366x366",
+            "canvasWidth": 366,
+            "canvasHeight": 366,
+            "cssWidth": 365.5,
+            "cssHeight": 365.5,
+            "square": true,
+            "canvasFill": true,
+            "rootBackground": "rgba(0, 0, 0, 0)",
+            "stageBackground": "rgba(0, 0, 0, 0)",
+            "border": "0px",
+            "boxShadow": "none",
+            "canvasBackground": "rgba(0, 0, 0, 0)",
+            "visiblePx": 255.99
+          }
+        ]
+      },
+      {
+        "theme": "dark",
+        "results": [
+          {
+            "theme": "dark",
+            "width": 80,
+            "mode": "live",
+            "buffer": "114x114",
+            "fallbackReason": null
+          },
+          {
+            "theme": "dark",
+            "width": 110,
+            "mode": "live",
+            "buffer": "157x157",
+            "fallbackReason": null
+          },
+          {
+            "theme": "dark",
+            "width": 160,
+            "mode": "live",
+            "buffer": "228x228",
+            "fallbackReason": null
+          },
+          {
+            "theme": "dark",
+            "width": 256,
+            "mode": "live",
+            "buffer": "366x366",
+            "fallbackReason": null
+          }
+        ],
+        "checks": [
+          {
+            "mode": "live",
+            "width": 80,
+            "buffer": "114x114",
+            "canvasWidth": 114,
+            "canvasHeight": 114,
+            "cssWidth": 114.22,
+            "cssHeight": 114.22,
+            "square": true,
+            "canvasFill": true,
+            "rootBackground": "rgba(0, 0, 0, 0)",
+            "stageBackground": "rgba(0, 0, 0, 0)",
+            "border": "0px",
+            "boxShadow": "none",
+            "canvasBackground": "rgba(0, 0, 0, 0)",
+            "visiblePx": 80
+          },
+          {
+            "mode": "live",
+            "width": 110,
+            "buffer": "157x157",
+            "canvasWidth": 157,
+            "canvasHeight": 157,
+            "cssWidth": 157.05,
+            "cssHeight": 157.05,
+            "square": true,
+            "canvasFill": true,
+            "rootBackground": "rgba(0, 0, 0, 0)",
+            "stageBackground": "rgba(0, 0, 0, 0)",
+            "border": "0px",
+            "boxShadow": "none",
+            "canvasBackground": "rgba(0, 0, 0, 0)",
+            "visiblePx": 109.99
+          },
+          {
+            "mode": "live",
+            "width": 160,
+            "buffer": "228x228",
+            "canvasWidth": 228,
+            "canvasHeight": 228,
+            "cssWidth": 228.44,
+            "cssHeight": 228.44,
+            "square": true,
+            "canvasFill": true,
+            "rootBackground": "rgba(0, 0, 0, 0)",
+            "stageBackground": "rgba(0, 0, 0, 0)",
+            "border": "0px",
+            "boxShadow": "none",
+            "canvasBackground": "rgba(0, 0, 0, 0)",
+            "visiblePx": 160
+          },
+          {
+            "mode": "live",
+            "width": 256,
+            "buffer": "366x366",
+            "canvasWidth": 366,
+            "canvasHeight": 366,
+            "cssWidth": 365.5,
+            "cssHeight": 365.5,
+            "square": true,
+            "canvasFill": true,
+            "rootBackground": "rgba(0, 0, 0, 0)",
+            "stageBackground": "rgba(0, 0, 0, 0)",
+            "border": "0px",
+            "boxShadow": "none",
+            "canvasBackground": "rgba(0, 0, 0, 0)",
+            "visiblePx": 255.99
+          }
+        ]
+      }
+    ]
+  }
+}

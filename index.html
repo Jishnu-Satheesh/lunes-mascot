@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='17' r='13' fill='%23F08A5D'/%3E%3C/svg%3E" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="light dark" />
+    <title>LUNES — Mascot Runtime Review</title>
+    <link rel="stylesheet" href="./src/styles.css" />
+  </head>
+  <body>
+    <div class="page">
+      <header class="topbar">
+        <div class="brand">
+          <span class="brand__mark" aria-hidden="true"></span>
+          <div>
+            <h1 class="brand__name">LUNES</h1>
+            <p class="brand__sub">Mascot Runtime v1 · review surface</p>
+          </div>
+        </div>
+        <div class="topbar__actions">
+          <div class="segmented" role="group" aria-label="Theme">
+            <button type="button" class="segmented__btn is-active" data-theme-btn="light">Light</button>
+            <button type="button" class="segmented__btn" data-theme-btn="dark">Dark</button>
+          </div>
+        </div>
+      </header>
+
+      <main class="layout">
+        <section class="stage-card" aria-label="Mascot stage">
+          <div class="stage" id="stage" data-theme="light">
+            <div class="stage__grid" aria-hidden="true"></div>
+            <div class="stage__mount" id="mascot-mount"></div>
+            <div class="stage__hint" aria-hidden="true">
+              <span>Move the pointer · click to react</span>
+            </div>
+          </div>
+          <div class="stage-meta">
+            <div class="status-line">
+              <span class="dot" id="status-dot" aria-hidden="true"></span>
+              <span id="status-text">Loading runtime…</span>
+            </div>
+            <div class="stage-meta__right">
+              <span class="pill" id="pill-buffer">buffer —</span>
+              <span class="pill" id="pill-mode">mode loading</span>
+            </div>
+          </div>
+        </section>
+
+        <aside class="panel" aria-label="Runtime controls">
+          <section class="group">
+            <h2 class="group__title">Scale <span class="group__note">visible mascot width</span></h2>
+            <div class="segmented segmented--wide" role="group" aria-label="Visible mascot width" id="scale-group">
+              <button type="button" class="segmented__btn" data-width="80">80 px</button>
+              <button type="button" class="segmented__btn" data-width="110">110 px</button>
+              <button type="button" class="segmented__btn" data-width="160">160 px</button>
+              <button type="button" class="segmented__btn is-active" data-width="256">256 px</button>
+            </div>
+            <label class="slider-row">
+              <span>Custom</span>
+              <input type="range" id="scale-range" min="56" max="320" step="2" value="256" />
+              <output id="scale-output">256 px</output>
+            </label>
+          </section>
+
+          <section class="group">
+            <h2 class="group__title">Expression</h2>
+            <div class="chips" id="expression-chips" role="group" aria-label="Expression"></div>
+          </section>
+
+          <section class="group">
+            <h2 class="group__title">Actions</h2>
+            <div class="actions">
+              <button type="button" class="btn btn--primary" id="btn-hop">Hop <kbd>H</kbd></button>
+              <button type="button" class="btn" id="btn-react">React</button>
+              <button type="button" class="btn" id="btn-pause">Pause</button>
+              <button type="button" class="btn" id="btn-reset">Reset</button>
+            </div>
+            <label class="switch-row">
+              <input type="checkbox" id="toggle-fallback" />
+              <span>Force static fallback</span>
+              <em class="switch-row__note">optimized PNG</em>
+            </label>
+            <label class="switch-row">
+              <input type="checkbox" id="toggle-reduced" />
+              <span>Reduced motion</span>
+              <em class="switch-row__note">defaults to static</em>
+            </label>
+          </section>
+
+          <section class="group">
+            <h2 class="group__title">Animation 05 clips</h2>
+            <div class="clip-row">
+              <select id="clip-select" aria-label="Animation clip"></select>
+              <button type="button" class="btn" id="btn-play">Play</button>
+            </div>
+            <label class="switch-row switch-row--compact">
+              <input type="checkbox" id="toggle-loop-clip" />
+              <span>Loop selected clip</span>
+            </label>
+          </section>
+
+          <section class="group group--stats">
+            <h2 class="group__title">Performance</h2>
+            <dl class="stats" id="stats-grid">
+              <div><dt>FPS</dt><dd id="st-fps">—</dd></div>
+              <div><dt>Frame</dt><dd id="st-frame">—</dd></div>
+              <div><dt>p95</dt><dd id="st-p95">—</dd></div>
+              <div><dt>Draw calls</dt><dd id="st-calls">—</dd></div>
+              <div><dt>Triangles</dt><dd id="st-tris">—</dd></div>
+              <div><dt>Canvas</dt><dd id="st-canvas">—</dd></div>
+              <div><dt>JS heap</dt><dd id="st-heap">—</dd></div>
+              <div><dt>Quality</dt><dd id="st-quality">optimized</dd></div>
+            </dl>
+            <p class="stats-note" id="st-gpu">WebGL renderer —</p>
+          </section>
+
+          <section class="group group--log">
+            <h2 class="group__title">Events</h2>
+            <ol class="log" id="event-log" aria-live="polite"></ol>
+          </section>
+        </aside>
+      </main>
+
+      <footer class="footer">
+        <span>Keyboard: <kbd>Tab</kbd> focus mascot · <kbd>Enter</kbd>/<kbd>Space</kbd> react · <kbd>H</kbd> hop · arrows look · <kbd>Esc</kbd> neutral</span>
+        <a href="./compare.html">Comparison sheet →</a>
+      </footer>
+    </div>
+    <script type="module" src="./src/main.ts"></script>
+  </body>
+</html>

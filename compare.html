@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='17' r='13' fill='%23F08A5D'/%3E%3C/svg%3E" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LUNES — Visual Comparison Sheet</title>
+    <style>
+      :root { color-scheme: light; }
+      * { box-sizing: border-box; }
+      html, body { margin: 0; padding: 0; }
+      body { font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background: #e9e4de; color: #211d1b; }
+      .sheet { display: flex; flex-direction: column; gap: 18px; padding: 18px; width: max-content; }
+      .band { display: flex; align-items: stretch; gap: 0; border-radius: 16px; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,.12); }
+      .band--light { background: #F5F2EE; color: #211D1B; }
+      .band--dark { background: #1D1D1E; color: #F5F2EE; }
+      .band__cells { display: flex; align-items: stretch; }
+      .band__cell { display: flex; flex-direction: column; align-items: center; justify-content: flex-end; gap: 12px; padding: 24px 26px 18px; }
+      .band__stage { display: flex; align-items: flex-end; justify-content: center; flex: 1; }
+      .band__label { font-size: 11px; letter-spacing: .08em; text-transform: uppercase; opacity: .62; font-variant-numeric: tabular-nums; white-space: nowrap; }
+      .band__title { writing-mode: vertical-rl; transform: rotate(180deg); font-size: 11px; letter-spacing: .14em; text-transform: uppercase; padding: 18px 10px; opacity: .55; border-right: 1px solid currentColor; white-space: nowrap; }
+    </style>
+  </head>
+  <body>
+    <div class="sheet" id="sheet"></div>
+    <script type="module" src="./src/compare.ts"></script>
+  </body>
+</html>
